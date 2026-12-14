@@ -8,7 +8,7 @@ const LANGUAGE = "romaji"; // Title language: romaji / native / english
 const CALENDAR_ID = "YOUR_CALENDAR_ID";
 
 // Some more advanced settings for more customization (may break depending on the values set)
-const FORESIGHT = 3; // How many month in the futur do you want to see your schedule (Default: 3) (Reduce this value if you have too much anime and the script doesn't have enough time to run)
+const FORESIGHT = 2; // How many month in the futur do you want to see your schedule (Default: 3) (Reduce this value if you have too much anime and the script doesn't have enough time to run)
 const ALL_DAY_EVENT = true // Do you want your calendar event to be displayed as an all day event?
 // const PRIVATE_LIST = false
 
